@@ -1,0 +1,9 @@
+contact@company.co.uk
+emergency@company.com
+hr@company.org
+info@company.com
+john.smith@company.com
+management@company.com
+sales@company.com
+support@company.com
+tech.support@company.com

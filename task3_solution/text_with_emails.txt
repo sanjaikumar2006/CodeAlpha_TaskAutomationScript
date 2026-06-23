@@ -1,0 +1,19 @@
+Dear Customer,
+
+Thank you for contacting us. Here are the important email addresses:
+
+Support Team: support@company.com
+Sales Department: sales@company.com
+Technical Support: tech.support@company.com
+HR Department: hr@company.org
+CEO Email: john.smith@company.com
+
+For urgent matters, contact: emergency@company.com
+General inquiries: info@company.com
+
+Please note: Do not share your password with anyone at these email addresses.
+Contact us at: contact@company.co.uk
+
+Best regards,
+Company Management Team
+management@company.com

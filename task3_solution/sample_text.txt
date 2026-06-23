@@ -1,0 +1,8 @@
+
+    Contact information:
+    For support, email us at: support@example.com
+    Sales team: sales@company.org
+    My personal email is john.doe@email.com
+    You can reach us at: contact@example.com
+    Another contact: sarah.smith@domain.co.uk
+    
